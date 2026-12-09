@@ -3,4 +3,5 @@ Repositório para registrar toda a minha jornada de aprendizado em Tecnologia da
 
 
 
-Aula hardware= 
+📚 Aula 1 — Algoritmos
+Aprendi que algoritmo é uma sequência de passos para resolver um problema! Exemplo: atravessar a rua, olhar para os lados antes de passar!
